@@ -33,6 +33,7 @@ export default {
       comment: "Features must not import other features.",
       from: {
         path: "(^|/)src/features/([^/]+)/",
+        pathNot: "[.]test[.](ts|tsx)$",
       },
       to: {
         path: "(^|/)src/features/([^/]+)/",

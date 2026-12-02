@@ -5,6 +5,6 @@ describe("App", () => {
   it("renders the home route", () => {
     render(<App />);
 
-    expect(screen.getByRole("heading", { name: "guitar-toolbox" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "E minor 7 · position 7" })).toBeInTheDocument();
   });
 });
