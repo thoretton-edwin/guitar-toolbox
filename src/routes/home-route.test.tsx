@@ -2,10 +2,9 @@ import { render, screen } from "@testing-library/react";
 import { HomeRoute } from "./home-route";
 
 describe("HomeRoute", () => {
-  it("shows the application title and hello world message", () => {
+  it("shows the chord exercise", () => {
     render(<HomeRoute />);
 
-    expect(screen.getByRole("heading", { name: "guitar-toolbox" })).toBeInTheDocument();
-    expect(screen.getByText("Hello, world!")).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "E minor 7 · position 7" })).toBeInTheDocument();
   });
 });
